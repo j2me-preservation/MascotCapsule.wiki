@@ -4,6 +4,7 @@ Fishlabs
 
 Capcom
 
+- Resident Evil: The Missions 3D (2007)
 - Devil May Cry 3D (2008)
 
 From Software
