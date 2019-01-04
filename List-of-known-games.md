@@ -14,6 +14,7 @@ Fishlabs
 - Powerboat Challenge
 - Rally Master Pro
 - Snowboard Hero
+- Speed Spirit
 - Tank Raid
 
 Capcom
