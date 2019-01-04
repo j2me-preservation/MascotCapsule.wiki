@@ -50,7 +50,6 @@ Unsorted
 - Alpha Wing 2
 - Bruce Lee - Iron Fist 3D
 - DragRace3D
-- Extreme Air Snowboarding
 - KickShotPool3D
 - RealBoxing3D
 - "Stalker Mobile"
