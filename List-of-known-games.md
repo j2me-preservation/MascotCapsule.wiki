@@ -14,6 +14,7 @@ Fishlabs
 - Planet Riders
 - Powerboat Challenge
 - Rally Master Pro
+- [Robot Alliance](https://github.com/nikita36078/J2ME-Loader/issues/478)
 - Snowboard Hero
 - Speed Spirit
 - Tank Raid
@@ -25,7 +26,7 @@ Capcom
 
 From Software
 
-- Tenchu: Ayame's Tale 3D
+- [Tenchu: Ayame's Tale 3D](https://github.com/nikita36078/J2ME-Loader/issues/653)
 
 Indiagames Ltd.
 
@@ -48,12 +49,21 @@ Unsorted
 - 4 Wheel Xtreme 3D
 - Aero Mission 3D
 - Alpha Wing 2
+- [Black Shark](https://github.com/nikita36078/J2ME-Loader/issues/479)
 - Bruce Lee - Iron Fist 3D
 - DragRace3D
+- [Honey Cave 3D](https://github.com/nikita36078/J2ME-Loader/issues/555)
+- [Hungry Puppy 3D](https://github.com/nikita36078/J2ME-Loader/issues/638)
 - KickShotPool3D
+- [Marble Madness 3D](https://github.com/nikita36078/J2ME-Loader/issues/717)
+- [Need for Speed: Hot Pursuit 3D (2013 Bonus Edition)](https://github.com/nikita36078/J2ME-Loader/issues/649)
+- [Need for Speed: The Run](https://github.com/nikita36078/J2ME-Loader/issues/646)
+- [Race Driver Grid](https://github.com/nikita36078/J2ME-Loader/issues/505)
 - RealBoxing3D
-- "Stalker Mobile"
+- [Splinter Cell: Pandora Tomorrow](https://github.com/nikita36078/J2ME-Loader/issues/518)
+- Stalker Mobile
 - Tomb Raider Underworld
 - Tony Hawk's Downhill Jam
+- [Treasure Towers](https://github.com/nikita36078/J2ME-Loader/issues/349)
 - V-Rally
 - Virtua Tennis Mobile
